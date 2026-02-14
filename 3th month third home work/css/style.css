@@ -1,0 +1,50 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  
+  #fullInput {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    font-size: 24px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+  }
+
+
+  #square {
+    width: 150px;
+    height: 150px;
+    background-color: gray;
+    position: absolute;
+    top: 175px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1; 
+  }
+
+
+  #controls {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+  }
+
+  #controls button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+  }
